@@ -55,30 +55,8 @@ AnimationClip:
     m_Center: {x: 0, y: 0, z: 0}
     m_Extent: {x: 0, y: 0, z: 0}
   m_ClipBindingConstant:
-    genericBindings:
-    - serializedVersion: 2
-      path: 0
-      attribute: 0
-      script: {fileID: 0}
-      typeID: 212
-      customType: 23
-      isPPtrCurve: 1
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-      metaData: 0
-    pptrCurveMapping:
-    - {fileID: 7166236263522030466, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: 2470319409956435798, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -4540918584354326388, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -4455822056875728695, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -5364790588639958657, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -1512656188830553638, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -2754230144694611447, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -2419971920513260168, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: 1843850012483549754, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: 241620830004830169, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: -362971539341918764, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
-    - {fileID: 2178398316516280758, guid: 83ce328a5961d5b419d3f2aabae02443, type: 3}
+    genericBindings: []
+    pptrCurveMapping: []
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

@@ -1,53 +1,81 @@
-using System;
+
 using UnityEngine;
 
 public class PlayerShooting : MonoBehaviour
 {
-    public GameObject bulletPrefab;
-    public float bulletSpeed = 30f;
-    //public float fireRate = 0.2f;
+    [Header("Shooting")]
+    [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private Transform firePoint;
+    [SerializeField] private float bulletSpeed = 30f;
+    [SerializeField] private float fireRate = 0.2f;
 
     private float fireCooldown;
     private PlayerAim aim;
-    private PlayerMovement movement;
     private InputSystem_Actions actions;
 
     private void Awake()
     {
         aim = GetComponent<PlayerAim>();
-        movement = GetComponent<PlayerMovement>();
         actions = new InputSystem_Actions();
-    }
-
-    private void Update()
-    {
-        fireCooldown -= Time.deltaTime;
-
-        if (actions.Player.Attack.IsPressed() && /*fireCooldown < 0 &&*/ movement.isGround && movement.isMoving ==false)
-        {
-            Shoot();
-            //fireCooldown = fireRate;
-            
-        }
     }
 
     private void OnEnable()
     {
         actions.Player.Enable();
     }
+
     private void OnDisable()
     {
         actions.Player.Disable();
     }
 
+    private void Update()
+    {
+        fireCooldown -= Time.deltaTime;
+
+        if (actions.Player.Attack.IsPressed()
+            && fireCooldown <= 0f)
+        {
+            Shoot();
+            fireCooldown = fireRate;
+        }
+    }
+
     private void Shoot()
     {
-        Vector2 shootDirection = aim.clampedOffset.normalized;
+        if (bulletPrefab == null ||
+            firePoint == null ||
+            aim == null ||
+            bulletSpeed <= 0f)
+            return;
 
-        GameObject bullet = Instantiate(bulletPrefab, transform.position, Quaternion.identity);
-        bullet.GetComponent<Rigidbody2D>().linearVelocity = shootDirection * bulletSpeed;
+        aim.UpdateAim();
 
-        float range = aim.limitOffset.magnitude;
-        Destroy(bullet, range / bulletSpeed);
+        Vector2 direction = aim.AimDirection;
+
+        float angle = Mathf.Atan2(
+            direction.y,
+            direction.x
+        ) * Mathf.Rad2Deg;
+
+        GameObject bullet = Instantiate(
+            bulletPrefab,
+            firePoint.position,
+            Quaternion.Euler(0f, 0f, angle)
+        );
+
+        Rigidbody2D bulletRb =
+            bullet.GetComponent<Rigidbody2D>();
+
+        if (bulletRb != null)
+        {
+            bulletRb.linearVelocity =
+                direction * bulletSpeed;
+        }
+
+        Destroy(
+            bullet,
+            aim.ShootRange / bulletSpeed
+        );
     }
 }
