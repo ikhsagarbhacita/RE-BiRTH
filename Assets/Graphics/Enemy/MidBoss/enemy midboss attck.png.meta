@@ -199,9 +199,9 @@ TextureImporter:
       name: enemy midboss attck_2
       rect:
         serializedVersion: 2
-        x: 713
+        x: 711
         y: 414
-        width: 225
+        width: 230
         height: 230
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -221,9 +221,9 @@ TextureImporter:
       name: enemy midboss attck_4
       rect:
         serializedVersion: 2
-        x: 940
-        y: 411
-        width: 299
+        x: 941
+        y: 410
+        width: 297
         height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -243,9 +243,9 @@ TextureImporter:
       name: enemy midboss attck_6
       rect:
         serializedVersion: 2
-        x: 1245
-        y: 413
-        width: 231
+        x: 1243
+        y: 414
+        width: 238
         height: 236
       alignment: 0
       pivot: {x: 0.5, y: 0.5}

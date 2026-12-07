@@ -4,8 +4,8 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-    protected SpriteRenderer sr;          
-    protected Transform player;           
+    protected SpriteRenderer sr;
+    protected Transform player;
     protected Animator anim;
     protected Rigidbody2D rb;
     protected Collider2D[] colliders;
@@ -18,7 +18,7 @@ public class Enemy : MonoBehaviour
     protected bool canMove = true;
 
 
-    [Header("Health & Damage")]          
+    [Header("Health & Damage")]
     [SerializeField] protected int maxHealth = 3;
     [SerializeField] protected int contactDamage = 1;     // damage kalau badan menyentuh player (0 = nonaktif)
     [SerializeField] protected float hurtStunDuration = 0.2f;
@@ -252,6 +252,9 @@ public class Enemy : MonoBehaviour
     {
         if (anim != null && animParams.Contains("xVelocity"))
             anim.SetFloat("xVelocity", Mathf.Abs(rb.linearVelocity.x));
+
+        if (anim != null && animParams.Contains("isGrounded"))
+            anim.SetBool("isGrounded", isGrounded);
     }
 
     protected virtual void HandleCollisions()
