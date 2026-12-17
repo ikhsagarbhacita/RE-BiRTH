@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -30,6 +29,7 @@ public class PlayerAim : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f) return;
         UpdateAim();
     }
 

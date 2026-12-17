@@ -1,0 +1,2938 @@
+fileFormatVersion: 2
+guid: 78641166d4d10524bb8d3d2ffae273d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5606685411276679929
+    second: ButtonLine MainMenu_0
+  - first:
+      213: -1121651936935686291
+    second: ButtonLine MainMenu_1
+  - first:
+      213: -1091862459284975651
+    second: ButtonLine MainMenu_2
+  - first:
+      213: 7977730976589189896
+    second: ButtonLine MainMenu_3
+  - first:
+      213: -8626066471212864681
+    second: ButtonLine MainMenu_4
+  - first:
+      213: -7511876320848967010
+    second: ButtonLine MainMenu_5
+  - first:
+      213: -7505359306706113176
+    second: ButtonLine MainMenu_6
+  - first:
+      213: 2145775047501607547
+    second: ButtonLine MainMenu_7
+  - first:
+      213: -7752369983471787586
+    second: ButtonLine MainMenu_8
+  - first:
+      213: -2619573453966872077
+    second: ButtonLine MainMenu_9
+  - first:
+      213: -7787780031599445371
+    second: ButtonLine MainMenu_10
+  - first:
+      213: -7342490464677773304
+    second: ButtonLine MainMenu_11
+  - first:
+      213: 4840582491950863134
+    second: ButtonLine MainMenu_12
+  - first:
+      213: 3227994576410039256
+    second: ButtonLine MainMenu_13
+  - first:
+      213: 8340534076598083463
+    second: ButtonLine MainMenu_14
+  - first:
+      213: -8169814408987242709
+    second: ButtonLine MainMenu_15
+  - first:
+      213: 9011839963007861233
+    second: ButtonLine MainMenu_16
+  - first:
+      213: -9090804895449612752
+    second: ButtonLine MainMenu_17
+  - first:
+      213: 3062165308583117766
+    second: ButtonLine MainMenu_18
+  - first:
+      213: -3210705690406366796
+    second: ButtonLine MainMenu_19
+  - first:
+      213: 4845568170648234290
+    second: ButtonLine MainMenu_20
+  - first:
+      213: -2017591913803713118
+    second: ButtonLine MainMenu_21
+  - first:
+      213: -7673714374612540285
+    second: ButtonLine MainMenu_22
+  - first:
+      213: -361774285568720032
+    second: ButtonLine MainMenu_23
+  - first:
+      213: 3020801337627368866
+    second: ButtonLine MainMenu_24
+  - first:
+      213: -4515066649330098041
+    second: ButtonLine MainMenu_25
+  - first:
+      213: 2767987919604436196
+    second: ButtonLine MainMenu_26
+  - first:
+      213: -1856681851659144922
+    second: ButtonLine MainMenu_27
+  - first:
+      213: -6464336274388586813
+    second: ButtonLine MainMenu_28
+  - first:
+      213: 1063791552495267548
+    second: ButtonLine MainMenu_29
+  - first:
+      213: 3815904638814213076
+    second: ButtonLine MainMenu_30
+  - first:
+      213: 8489799048292289079
+    second: ButtonLine MainMenu_31
+  - first:
+      213: 6326376218429091068
+    second: ButtonLine MainMenu_32
+  - first:
+      213: 3006310704419628669
+    second: ButtonLine MainMenu_33
+  - first:
+      213: -7021978229488924347
+    second: ButtonLine MainMenu_34
+  - first:
+      213: -7468448463802995302
+    second: ButtonLine MainMenu_35
+  - first:
+      213: 1397226608321100905
+    second: ButtonLine MainMenu_36
+  - first:
+      213: 4529279175169332020
+    second: ButtonLine MainMenu_37
+  - first:
+      213: 1527641802918356267
+    second: ButtonLine MainMenu_38
+  - first:
+      213: 6513328659370646560
+    second: ButtonLine MainMenu_39
+  - first:
+      213: -4592164250392786596
+    second: ButtonLine MainMenu_40
+  - first:
+      213: 3438622367702403103
+    second: ButtonLine MainMenu_41
+  - first:
+      213: 6598204093054712938
+    second: ButtonLine MainMenu_42
+  - first:
+      213: 4821067416931307550
+    second: ButtonLine MainMenu_43
+  - first:
+      213: -9173584050578341022
+    second: ButtonLine MainMenu_44
+  - first:
+      213: 7866519809752114073
+    second: ButtonLine MainMenu_45
+  - first:
+      213: -849339277552874737
+    second: ButtonLine MainMenu_46
+  - first:
+      213: -431107703784228274
+    second: ButtonLine MainMenu_47
+  - first:
+      213: -6495170392177721411
+    second: ButtonLine MainMenu_48
+  - first:
+      213: -6913051043803977643
+    second: ButtonLine MainMenu_49
+  - first:
+      213: 7929689744104876562
+    second: ButtonLine MainMenu_50
+  - first:
+      213: -65341986447016195
+    second: ButtonLine MainMenu_51
+  - first:
+      213: -8334847422546262432
+    second: ButtonLine MainMenu_52
+  - first:
+      213: -2981110574344001263
+    second: ButtonLine MainMenu_53
+  - first:
+      213: -8788117110137428767
+    second: ButtonLine MainMenu_54
+  - first:
+      213: -4005965731592332539
+    second: ButtonLine MainMenu_55
+  - first:
+      213: 1355586228443511825
+    second: ButtonLine MainMenu_56
+  - first:
+      213: 6409677156583521919
+    second: ButtonLine MainMenu_57
+  - first:
+      213: -1537688499464847518
+    second: ButtonLine MainMenu_58
+  - first:
+      213: 5700297097659965549
+    second: ButtonLine MainMenu_59
+  - first:
+      213: -740341824481376274
+    second: ButtonLine MainMenu_60
+  - first:
+      213: -2623163059889789433
+    second: ButtonLine MainMenu_61
+  - first:
+      213: 5729624371898929176
+    second: ButtonLine MainMenu_62
+  - first:
+      213: 4932718162144972145
+    second: ButtonLine MainMenu_63
+  - first:
+      213: 6626497288884881862
+    second: ButtonLine MainMenu_64
+  - first:
+      213: 2460069412242520439
+    second: ButtonLine MainMenu_65
+  - first:
+      213: 1024635868039776279
+    second: ButtonLine MainMenu_66
+  - first:
+      213: 5769608765032986553
+    second: ButtonLine MainMenu_67
+  - first:
+      213: -7725992807829669180
+    second: ButtonLine MainMenu_68
+  - first:
+      213: -8414151970190235940
+    second: ButtonLine MainMenu_69
+  - first:
+      213: -4813592163284025986
+    second: ButtonLine MainMenu_70
+  - first:
+      213: 3728798082977292065
+    second: ButtonLine MainMenu_71
+  - first:
+      213: -5259413281000301382
+    second: ButtonLine MainMenu_72
+  - first:
+      213: -152035978978060409
+    second: ButtonLine MainMenu_73
+  - first:
+      213: 8022223342996956291
+    second: ButtonLine MainMenu_74
+  - first:
+      213: 7447139761084127363
+    second: ButtonLine MainMenu_75
+  - first:
+      213: 7203476929346076883
+    second: ButtonLine MainMenu_76
+  - first:
+      213: -7902990221149548669
+    second: ButtonLine MainMenu_77
+  - first:
+      213: 4018253404160419186
+    second: ButtonLine MainMenu_78
+  - first:
+      213: 6887609449190086920
+    second: ButtonLine MainMenu_79
+  - first:
+      213: 9073344722262600203
+    second: ButtonLine MainMenu_80
+  - first:
+      213: -8966405107506943746
+    second: ButtonLine MainMenu_81
+  - first:
+      213: -7711256045051663650
+    second: ButtonLine MainMenu_82
+  - first:
+      213: 8830861097548128004
+    second: ButtonLine MainMenu_83
+  - first:
+      213: -1259224587814388599
+    second: ButtonLine MainMenu_84
+  - first:
+      213: -8080403658905560987
+    second: ButtonLine MainMenu_85
+  - first:
+      213: -1363607526052633497
+    second: ButtonLine MainMenu_86
+  - first:
+      213: -4538896448050241787
+    second: ButtonLine MainMenu_87
+  - first:
+      213: -4249247455314786041
+    second: ButtonLine MainMenu_88
+  - first:
+      213: 4366561959444514396
+    second: ButtonLine MainMenu_89
+  - first:
+      213: 2794934633239737965
+    second: ButtonLine MainMenu_90
+  - first:
+      213: 8740596444343826766
+    second: ButtonLine MainMenu_91
+  - first:
+      213: 9055536662546848796
+    second: ButtonLine MainMenu_92
+  - first:
+      213: 3878550812532946789
+    second: ButtonLine MainMenu_93
+  - first:
+      213: -7523784236191149136
+    second: ButtonLine MainMenu_94
+  - first:
+      213: 1806762330308100567
+    second: ButtonLine MainMenu_95
+  - first:
+      213: 5518073376344048907
+    second: ButtonLine MainMenu_96
+  - first:
+      213: -5548859856234985127
+    second: ButtonLine MainMenu_97
+  - first:
+      213: -4332594639646546016
+    second: ButtonLine MainMenu_98
+  - first:
+      213: 2328405011165767139
+    second: ButtonLine MainMenu_99
+  - first:
+      213: 8425735021736472224
+    second: ButtonLine MainMenu_100
+  - first:
+      213: -4436826565812583740
+    second: ButtonLine MainMenu_101
+  - first:
+      213: 2127262257695105042
+    second: ButtonLine MainMenu_102
+  - first:
+      213: -7608485653797695290
+    second: ButtonLine MainMenu_103
+  - first:
+      213: 3973734381253353230
+    second: ButtonLine MainMenu_104
+  - first:
+      213: -5901682543800317000
+    second: ButtonLine MainMenu_105
+  - first:
+      213: -3709887752313727611
+    second: ButtonLine MainMenu_106
+  - first:
+      213: 7823231786697574236
+    second: ButtonLine MainMenu_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 87
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7051d7de25d0132b0800000000000000
+      internalID: -5606685411276679929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 87
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fc15191871f60f0800000000000000
+      internalID: -1121651936935686291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_2
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 0
+        width: 32655
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf0cb2d0ece8d0f0800000000000000
+      internalID: -1091862459284975651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_3
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 92
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8039a3d2e0896be60800000000000000
+      internalID: 7977730976589189896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_4
+      rect:
+        serializedVersion: 2
+        x: 32679
+        y: 92
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b237e4f3e0a4880800000000000000
+      internalID: -8626066471212864681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_5
+      rect:
+        serializedVersion: 2
+        x: 32688
+        y: 99
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a012b294470c790800000000000000
+      internalID: -7511876320848967010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_6
+      rect:
+        serializedVersion: 2
+        x: 32688
+        y: 87
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d2c14c97b97d790800000000000000
+      internalID: -7505359306706113176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_7
+      rect:
+        serializedVersion: 2
+        x: 32688
+        y: 93
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72fa32790357cd10800000000000000
+      internalID: 2145775047501607547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_8
+      rect:
+        serializedVersion: 2
+        x: 32690
+        y: 69
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb163c7e29c0a6490800000000000000
+      internalID: -7752369983471787586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_9
+      rect:
+        serializedVersion: 2
+        x: 32714
+        y: 90
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1f24d92d765abd0800000000000000
+      internalID: -2619573453966872077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_10
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 60
+        width: 9
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a72ab925f3ce390800000000000000
+      internalID: -7787780031599445371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_11
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 84
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800403613db3a1a90800000000000000
+      internalID: -7342490464677773304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_12
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 88
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13d4b241243d2340800000000000000
+      internalID: 4840582491950863134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_13
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 87
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3decfe6f32ccc20800000000000000
+      internalID: 3227994576410039256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_14
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 77
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f5ba87d878fb370800000000000000
+      internalID: 8340534076598083463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_15
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 84
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f827f941dfe9e80800000000000000
+      internalID: -8169814408987242709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_16
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 91
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1c0c713bc701d70800000000000000
+      internalID: 9011839963007861233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_17
+      rect:
+        serializedVersion: 2
+        x: 32710
+        y: 76
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ef75cdc19f6d180800000000000000
+      internalID: -9090804895449612752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_18
+      rect:
+        serializedVersion: 2
+        x: 32715
+        y: 87
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c30f95cf1ffe7a20800000000000000
+      internalID: 3062165308583117766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_19
+      rect:
+        serializedVersion: 2
+        x: 32731
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1d0058f284173d0800000000000000
+      internalID: -3210705690406366796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_20
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 72
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2396d6a049aee3340800000000000000
+      internalID: 4845568170648234290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_21
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 60
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5770418d21004e0800000000000000
+      internalID: -2017591913803713118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_22
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 78
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3842961fe6d718590800000000000000
+      internalID: -7673714374612540285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_23
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 65
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0634ecb3438bafaf0800000000000000
+      internalID: -361774285568720032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_24
+      rect:
+        serializedVersion: 2
+        x: 32674
+        y: 66
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2addd4acfca0ce920800000000000000
+      internalID: 3020801337627368866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_25
+      rect:
+        serializedVersion: 2
+        x: 32704
+        y: 75
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7806775edc24751c0800000000000000
+      internalID: -4515066649330098041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_26
+      rect:
+        serializedVersion: 2
+        x: 32719
+        y: 82
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec4892f85ed96620800000000000000
+      internalID: 2767987919604436196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_27
+      rect:
+        serializedVersion: 2
+        x: 32722
+        y: 74
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62131fa61bdbb36e0800000000000000
+      internalID: -1856681851659144922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_28
+      rect:
+        serializedVersion: 2
+        x: 32727
+        y: 82
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce656078601a46a0800000000000000
+      internalID: -6464336274388586813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_29
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 52
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeaa81e7c853ce00800000000000000
+      internalID: 1063791552495267548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_30
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 69
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3594d2d01d4f430800000000000000
+      internalID: 3815904638814213076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_31
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 64
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a49e7e043d1d570800000000000000
+      internalID: 8489799048292289079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_32
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 68
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfce1fee6adcbc750800000000000000
+      internalID: 6326376218429091068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_33
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 70
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76e26558af88b920800000000000000
+      internalID: 3006310704419628669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_34
+      rect:
+        serializedVersion: 2
+        x: 32687
+        y: 56
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54949ca110cec8e90800000000000000
+      internalID: -7021978229488924347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_35
+      rect:
+        serializedVersion: 2
+        x: 32699
+        y: 60
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9de5b311bdba5890800000000000000
+      internalID: -7468448463802995302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_36
+      rect:
+        serializedVersion: 2
+        x: 32710
+        y: 35
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cf3bb8232f36310800000000000000
+      internalID: 1397226608321100905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_37
+      rect:
+        serializedVersion: 2
+        x: 32724
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 433da84a96b3bde30800000000000000
+      internalID: 4529279175169332020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_38
+      rect:
+        serializedVersion: 2
+        x: 32729
+        y: 68
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b256cfe3026433510800000000000000
+      internalID: 1527641802918356267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 51
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c982718edf36a50800000000000000
+      internalID: 6513328659370646560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_40
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 47
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c590711d1fa5540c0800000000000000
+      internalID: -4592164250392786596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 44
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f184d9723d078bf20800000000000000
+      internalID: 3438622367702403103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_42
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 53
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cfd02f9a7819b50800000000000000
+      internalID: 6598204093054712938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_43
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 55
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e109668c54fd7e240800000000000000
+      internalID: 4821067416931307550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_44
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 50
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263c614e8e1e0b080800000000000000
+      internalID: -9173584050578341022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_45
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 51
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99329de961e7b2d60800000000000000
+      internalID: 7866519809752114073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_46
+      rect:
+        serializedVersion: 2
+        x: 32677
+        y: 57
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b8ca35d6a8634f0800000000000000
+      internalID: -849339277552874737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_47
+      rect:
+        serializedVersion: 2
+        x: 32678
+        y: 52
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ab108d3d5640af0800000000000000
+      internalID: -431107703784228274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_48
+      rect:
+        serializedVersion: 2
+        x: 32682
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbfbc92f0f48cd5a0800000000000000
+      internalID: -6495170392177721411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_49
+      rect:
+        serializedVersion: 2
+        x: 32683
+        y: 61
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558abebd3b8ef00a0800000000000000
+      internalID: -6913051043803977643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_50
+      rect:
+        serializedVersion: 2
+        x: 32684
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21aed681fcaeb0e60800000000000000
+      internalID: 7929689744104876562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_51
+      rect:
+        serializedVersion: 2
+        x: 32694
+        y: 49
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe38ec3fcbd71ff0800000000000000
+      internalID: -65341986447016195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_52
+      rect:
+        serializedVersion: 2
+        x: 32698
+        y: 49
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066cc0add6ca45c80800000000000000
+      internalID: -8334847422546262432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_53
+      rect:
+        serializedVersion: 2
+        x: 32706
+        y: 60
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119a01c2ab7f0a6d0800000000000000
+      internalID: -2981110574344001263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_54
+      rect:
+        serializedVersion: 2
+        x: 32712
+        y: 46
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4e9bdbc065a0680800000000000000
+      internalID: -8788117110137428767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_55
+      rect:
+        serializedVersion: 2
+        x: 32726
+        y: 54
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b1d024463f768c0800000000000000
+      internalID: -4005965731592332539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_56
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 44
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c79c81e7200d210800000000000000
+      internalID: 1355586228443511825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_57
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 14
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7eb81bf96fb3f850800000000000000
+      internalID: 6409677156583521919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_58
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 38
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fb13ee47809aae0800000000000000
+      internalID: -1537688499464847518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_59
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 39
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60663442068b1f40800000000000000
+      internalID: 5700297097659965549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_60
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 37
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee74c6b7807c9b5f0800000000000000
+      internalID: -740341824481376274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_61
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 44
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706a75b5817a89bd0800000000000000
+      internalID: -2623163059889789433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_62
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 36
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810d4776207b38f40800000000000000
+      internalID: 5729624371898929176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_63
+      rect:
+        serializedVersion: 2
+        x: 32679
+        y: 44
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dc4c7a809847440800000000000000
+      internalID: 4932718162144972145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_64
+      rect:
+        serializedVersion: 2
+        x: 32689
+        y: 44
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c98211fc2c06fb50800000000000000
+      internalID: 6626497288884881862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_65
+      rect:
+        serializedVersion: 2
+        x: 32698
+        y: 38
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 779f48fa81ce32220800000000000000
+      internalID: 2460069412242520439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_66
+      rect:
+        serializedVersion: 2
+        x: 32702
+        y: 24
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71882aaa4ec383e00800000000000000
+      internalID: 1024635868039776279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_67
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 32
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b775c46a94c11050800000000000000
+      internalID: 5769608765032986553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_68
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 14
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caf610b972c7c490800000000000000
+      internalID: -7725992807829669180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_69
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 29
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd668aafc5dea3b80800000000000000
+      internalID: -8414151970190235940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_70
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 30
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7df9d55e6fa23db0800000000000000
+      internalID: -4813592163284025986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_71
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 33
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12fd407b91a5fb330800000000000000
+      internalID: 3728798082977292065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_72
+      rect:
+        serializedVersion: 2
+        x: 32680
+        y: 31
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc510b8c7fc207b0800000000000000
+      internalID: -5259413281000301382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_73
+      rect:
+        serializedVersion: 2
+        x: 32685
+        y: 35
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7871fe7251cd3edf0800000000000000
+      internalID: -152035978978060409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_74
+      rect:
+        serializedVersion: 2
+        x: 32710
+        y: 32
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3842e2c70a9a45f60800000000000000
+      internalID: 8022223342996956291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_75
+      rect:
+        serializedVersion: 2
+        x: 32718
+        y: 22
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3885b14f72e895760800000000000000
+      internalID: 7447139761084127363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_76
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 19
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d005610a14e7f360800000000000000
+      internalID: 7203476929346076883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_77
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 17
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fcef40440f25290800000000000000
+      internalID: -7902990221149548669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_78
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2756c747e24b3c730800000000000000
+      internalID: 4018253404160419186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_79
+      rect:
+        serializedVersion: 2
+        x: 32682
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809599a4d44b59f50800000000000000
+      internalID: 6887609449190086920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_80
+      rect:
+        serializedVersion: 2
+        x: 32687
+        y: 16
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aa027c3fefaed70800000000000000
+      internalID: 9073344722262600203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_81
+      rect:
+        serializedVersion: 2
+        x: 32696
+        y: 19
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8ecce8f0ee09380800000000000000
+      internalID: -8966405107506943746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_82
+      rect:
+        serializedVersion: 2
+        x: 32705
+        y: 16
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edaac96ab7d1cf490800000000000000
+      internalID: -7711256045051663650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_83
+      rect:
+        serializedVersion: 2
+        x: 32716
+        y: 25
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f1c2c51658d8a70800000000000000
+      internalID: 8830861097548128004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_84
+      rect:
+        serializedVersion: 2
+        x: 32721
+        y: 23
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cb2e6b8e5568ee0800000000000000
+      internalID: -1259224587814388599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_85
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 10
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568da2d1fa3acdf80800000000000000
+      internalID: -8080403658905560987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_86
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 7
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76465940e2e731de0800000000000000
+      internalID: -1363607526052633497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_87
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 11
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fdea58ab99201c0800000000000000
+      internalID: -4538896448050241787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_88
+      rect:
+        serializedVersion: 2
+        x: 32675
+        y: 10
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709ca3fe3f3a705c0800000000000000
+      internalID: -4249247455314786041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_89
+      rect:
+        serializedVersion: 2
+        x: 32684
+        y: 5
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c568c6297f4299c30800000000000000
+      internalID: 4366561959444514396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_90
+      rect:
+        serializedVersion: 2
+        x: 32708
+        y: 11
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66f0b0ad3a99c620800000000000000
+      internalID: 2794934633239737965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_91
+      rect:
+        serializedVersion: 2
+        x: 32720
+        y: 10
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49f72e0826dc4970800000000000000
+      internalID: 8740596444343826766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_92
+      rect:
+        serializedVersion: 2
+        x: 32724
+        y: 16
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c91a5cd9abbad70800000000000000
+      internalID: 9055536662546848796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_93
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 6
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56734502a6163d530800000000000000
+      internalID: 3878550812532946789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_94
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b394239916269790800000000000000
+      internalID: -7523784236191149136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_95
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 0
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1429b44c8e21910800000000000000
+      internalID: 1806762330308100567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_96
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 0
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b050781ff72249c40800000000000000
+      internalID: 5518073376344048907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_97
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 8
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95940b02c5d7ef2b0800000000000000
+      internalID: -5548859856234985127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_98
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a72b1c51288fd3c0800000000000000
+      internalID: -4332594639646546016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_99
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 3
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e566cf6508205020800000000000000
+      internalID: 2328405011165767139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_100
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 8
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aeab2e5c593ee470800000000000000
+      internalID: 8425735021736472224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_101
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c289b6eeb93d62c0800000000000000
+      internalID: -4436826565812583740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_102
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210230ea0cd858d10800000000000000
+      internalID: 2127262257695105042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_103
+      rect:
+        serializedVersion: 2
+        x: 32676
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c09bbefb9a396690800000000000000
+      internalID: -7608485653797695290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_104
+      rect:
+        serializedVersion: 2
+        x: 32682
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fdc52bd5a852730800000000000000
+      internalID: 3973734381253353230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_105
+      rect:
+        serializedVersion: 2
+        x: 32698
+        y: 6
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb88afaef2091ea0800000000000000
+      internalID: -5901682543800317000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_106
+      rect:
+        serializedVersion: 2
+        x: 32714
+        y: 1
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58594cebeb4d38cc0800000000000000
+      internalID: -3709887752313727611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ButtonLine MainMenu_107
+      rect:
+        serializedVersion: 2
+        x: 32727
+        y: 0
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5747a95cd3b19c60800000000000000
+      internalID: 7823231786697574236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ButtonLine MainMenu_0: -5606685411276679929
+      ButtonLine MainMenu_1: -1121651936935686291
+      ButtonLine MainMenu_10: -7787780031599445371
+      ButtonLine MainMenu_100: 8425735021736472224
+      ButtonLine MainMenu_101: -4436826565812583740
+      ButtonLine MainMenu_102: 2127262257695105042
+      ButtonLine MainMenu_103: -7608485653797695290
+      ButtonLine MainMenu_104: 3973734381253353230
+      ButtonLine MainMenu_105: -5901682543800317000
+      ButtonLine MainMenu_106: -3709887752313727611
+      ButtonLine MainMenu_107: 7823231786697574236
+      ButtonLine MainMenu_11: -7342490464677773304
+      ButtonLine MainMenu_12: 4840582491950863134
+      ButtonLine MainMenu_13: 3227994576410039256
+      ButtonLine MainMenu_14: 8340534076598083463
+      ButtonLine MainMenu_15: -8169814408987242709
+      ButtonLine MainMenu_16: 9011839963007861233
+      ButtonLine MainMenu_17: -9090804895449612752
+      ButtonLine MainMenu_18: 3062165308583117766
+      ButtonLine MainMenu_19: -3210705690406366796
+      ButtonLine MainMenu_2: -1091862459284975651
+      ButtonLine MainMenu_20: 4845568170648234290
+      ButtonLine MainMenu_21: -2017591913803713118
+      ButtonLine MainMenu_22: -7673714374612540285
+      ButtonLine MainMenu_23: -361774285568720032
+      ButtonLine MainMenu_24: 3020801337627368866
+      ButtonLine MainMenu_25: -4515066649330098041
+      ButtonLine MainMenu_26: 2767987919604436196
+      ButtonLine MainMenu_27: -1856681851659144922
+      ButtonLine MainMenu_28: -6464336274388586813
+      ButtonLine MainMenu_29: 1063791552495267548
+      ButtonLine MainMenu_3: 7977730976589189896
+      ButtonLine MainMenu_30: 3815904638814213076
+      ButtonLine MainMenu_31: 8489799048292289079
+      ButtonLine MainMenu_32: 6326376218429091068
+      ButtonLine MainMenu_33: 3006310704419628669
+      ButtonLine MainMenu_34: -7021978229488924347
+      ButtonLine MainMenu_35: -7468448463802995302
+      ButtonLine MainMenu_36: 1397226608321100905
+      ButtonLine MainMenu_37: 4529279175169332020
+      ButtonLine MainMenu_38: 1527641802918356267
+      ButtonLine MainMenu_39: 6513328659370646560
+      ButtonLine MainMenu_4: -8626066471212864681
+      ButtonLine MainMenu_40: -4592164250392786596
+      ButtonLine MainMenu_41: 3438622367702403103
+      ButtonLine MainMenu_42: 6598204093054712938
+      ButtonLine MainMenu_43: 4821067416931307550
+      ButtonLine MainMenu_44: -9173584050578341022
+      ButtonLine MainMenu_45: 7866519809752114073
+      ButtonLine MainMenu_46: -849339277552874737
+      ButtonLine MainMenu_47: -431107703784228274
+      ButtonLine MainMenu_48: -6495170392177721411
+      ButtonLine MainMenu_49: -6913051043803977643
+      ButtonLine MainMenu_5: -7511876320848967010
+      ButtonLine MainMenu_50: 7929689744104876562
+      ButtonLine MainMenu_51: -65341986447016195
+      ButtonLine MainMenu_52: -8334847422546262432
+      ButtonLine MainMenu_53: -2981110574344001263
+      ButtonLine MainMenu_54: -8788117110137428767
+      ButtonLine MainMenu_55: -4005965731592332539
+      ButtonLine MainMenu_56: 1355586228443511825
+      ButtonLine MainMenu_57: 6409677156583521919
+      ButtonLine MainMenu_58: -1537688499464847518
+      ButtonLine MainMenu_59: 5700297097659965549
+      ButtonLine MainMenu_6: -7505359306706113176
+      ButtonLine MainMenu_60: -740341824481376274
+      ButtonLine MainMenu_61: -2623163059889789433
+      ButtonLine MainMenu_62: 5729624371898929176
+      ButtonLine MainMenu_63: 4932718162144972145
+      ButtonLine MainMenu_64: 6626497288884881862
+      ButtonLine MainMenu_65: 2460069412242520439
+      ButtonLine MainMenu_66: 1024635868039776279
+      ButtonLine MainMenu_67: 5769608765032986553
+      ButtonLine MainMenu_68: -7725992807829669180
+      ButtonLine MainMenu_69: -8414151970190235940
+      ButtonLine MainMenu_7: 2145775047501607547
+      ButtonLine MainMenu_70: -4813592163284025986
+      ButtonLine MainMenu_71: 3728798082977292065
+      ButtonLine MainMenu_72: -5259413281000301382
+      ButtonLine MainMenu_73: -152035978978060409
+      ButtonLine MainMenu_74: 8022223342996956291
+      ButtonLine MainMenu_75: 7447139761084127363
+      ButtonLine MainMenu_76: 7203476929346076883
+      ButtonLine MainMenu_77: -7902990221149548669
+      ButtonLine MainMenu_78: 4018253404160419186
+      ButtonLine MainMenu_79: 6887609449190086920
+      ButtonLine MainMenu_8: -7752369983471787586
+      ButtonLine MainMenu_80: 9073344722262600203
+      ButtonLine MainMenu_81: -8966405107506943746
+      ButtonLine MainMenu_82: -7711256045051663650
+      ButtonLine MainMenu_83: 8830861097548128004
+      ButtonLine MainMenu_84: -1259224587814388599
+      ButtonLine MainMenu_85: -8080403658905560987
+      ButtonLine MainMenu_86: -1363607526052633497
+      ButtonLine MainMenu_87: -4538896448050241787
+      ButtonLine MainMenu_88: -4249247455314786041
+      ButtonLine MainMenu_89: 4366561959444514396
+      ButtonLine MainMenu_9: -2619573453966872077
+      ButtonLine MainMenu_90: 2794934633239737965
+      ButtonLine MainMenu_91: 8740596444343826766
+      ButtonLine MainMenu_92: 9055536662546848796
+      ButtonLine MainMenu_93: 3878550812532946789
+      ButtonLine MainMenu_94: -7523784236191149136
+      ButtonLine MainMenu_95: 1806762330308100567
+      ButtonLine MainMenu_96: 5518073376344048907
+      ButtonLine MainMenu_97: -5548859856234985127
+      ButtonLine MainMenu_98: -4332594639646546016
+      ButtonLine MainMenu_99: 2328405011165767139
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

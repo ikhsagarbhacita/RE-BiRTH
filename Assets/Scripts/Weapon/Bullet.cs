@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
@@ -7,6 +6,9 @@ public class Bullet : MonoBehaviour
 {
     [Header("Damage")]
     [SerializeField] private int damage = 1;
+
+    [Header("Restoration")]
+    [SerializeField] private int waterAmount = 1;
 
     [Header("Collision")]
     [SerializeField] private LayerMask groundLayer;
@@ -23,12 +25,10 @@ public class Bullet : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (hasHit)
-            return;
+        if (hasHit) return;
 
-        // Skip collider Player
-        if (other.GetComponentInParent<PlayerHealth>() != null)
-            return;
+        // Skip Player Collider
+        if (other.GetComponentInParent<PlayerHealth>() != null) return;
 
         // Detect Enemy
         Enemy enemy = other.GetComponentInParent<Enemy>();
@@ -44,9 +44,25 @@ public class Bullet : MonoBehaviour
             return;
         }
 
-        // Mengabaikan trigger envi (misal: trigger untuk spawn enemy)
-        if (other.isTrigger)
+        // Detect Restoreable Plant
+        RestoreablePlant plant = other.GetComponentInParent<RestoreablePlant>();
+
+        if (plant != null)
+        {
+            // Bullet melewati tanaman yang sudah dipulihkan
+            if (plant.IsRestored) return;
+
+            hasHit = true;
+            plant.ReceiveWater(waterAmount);
+
+            Debug.Log("Bullet watered " + plant.name + " | Water: " + waterAmount);
+
+            Destroy(gameObject);
             return;
+        }
+
+        // Skip trigger environment lainnya
+        if (other.isTrigger) return;
 
         // Bullet hancur pas nyentuh ground
         bool hitGround = (groundLayer.value & (1 << other.gameObject.layer)) != 0;

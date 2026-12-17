@@ -24,6 +24,7 @@ public class PlayerHealth : MonoBehaviour
     public int CurrentHealth { get; private set; }
     public int MaxHealth => maxHealth;
     public bool IsDead { get; private set; }
+    public DeathCause LastDeathCause { get; private set; }
 
     private PlayerMovement movement;
     private PlayerShooting shooting;
@@ -45,10 +46,10 @@ public class PlayerHealth : MonoBehaviour
 
     private void Start()
     {
-        OnHealthChanged?.Invoke(CurrentHealth, maxHealth); 
+        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
     }
 
-    public void TakeDamage(int damage, float sourceX)
+    public void TakeDamage(int damage, float sourceX, DeathCause cause = DeathCause.Unknown)
     {
         if (IsDead || isInvincible) return;
 
@@ -60,6 +61,7 @@ public class PlayerHealth : MonoBehaviour
 
         if (CurrentHealth <= 0)
         {
+            LastDeathCause = cause;
             Die();
             return;
         }
@@ -85,7 +87,7 @@ public class PlayerHealth : MonoBehaviour
         float t = 0f;
         while (t < duration)
         {
-            sprite.enabled = !sprite.enabled; // efek berkedip
+            sprite.enabled = !sprite.enabled; // Efek berkedip
             yield return new WaitForSeconds(0.1f);
             t += 0.1f;
         }
@@ -105,7 +107,7 @@ public class PlayerHealth : MonoBehaviour
         sprite.enabled = false;
         SetControl(false);
         rb.linearVelocity = Vector2.zero;
-        rb.simulated = false;   
+        rb.simulated = false;
 
         OnDied?.Invoke();
     }
@@ -118,6 +120,7 @@ public class PlayerHealth : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
 
         IsDead = false;
+        LastDeathCause = DeathCause.Unknown;
         CurrentHealth = maxHealth;
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
 
@@ -125,25 +128,20 @@ public class PlayerHealth : MonoBehaviour
 
         // Reset movement dan Flight Energy
         movement.ResetMovementState();
-
         SetControl(true);
-
-        StartCoroutine(
-            InvincibleRoutine(respawnInvincibleDuration)
-        );
+        StartCoroutine(InvincibleRoutine(respawnInvincibleDuration));
     }
 
-    public void Kill()
+    public void Kill() => Kill(DeathCause.Unknown);
+
+    public void Kill(DeathCause cause)
     {
         if (IsDead) return;
 
+        LastDeathCause = cause;
         CurrentHealth = 0;
 
-        OnHealthChanged?.Invoke(
-            CurrentHealth,
-            maxHealth
-        );
-
+        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
         Die();
     }
 

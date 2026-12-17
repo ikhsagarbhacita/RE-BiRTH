@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class PlayerShooting : MonoBehaviour
@@ -36,6 +35,7 @@ public class PlayerShooting : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f) return;
         fireCooldown -= Time.deltaTime;
 
         if (actions.Player.Attack.IsPressed() && fireCooldown <= 0f)

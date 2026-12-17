@@ -37,6 +37,7 @@ public class Enemy : MonoBehaviour
     [SerializeField] protected float deathRotationSpeed = 150f;
     protected int deathRotationDirection = 1;
     protected bool isDead;
+    public bool IsDead => isDead;
 
 
     [Header("Collision Detector")]
@@ -170,6 +171,9 @@ public class Enemy : MonoBehaviour
         SetVelocityX(moveSpeed * isFacingDirection);
     }
 
+    [SerializeField] private DeathCause damageCauseOverride = DeathCause.Unknown;
+    protected DeathCause DamageCause => damageCauseOverride != DeathCause.Unknown ? damageCauseOverride : this is EnemyMidBoss ? DeathCause.MidBoss : this is EnemyKroco ? DeathCause.Kroco : DeathCause.Unknown;
+
     // Damage
     public virtual void TakeDamage(int damage)
     {
@@ -200,7 +204,7 @@ public class Enemy : MonoBehaviour
 
         PlayerHealth p = collision.collider.GetComponentInParent<PlayerHealth>();
         if (p != null)
-            p.TakeDamage(contactDamage, transform.position.x);
+            p.TakeDamage(contactDamage, transform.position.x, DamageCause);
     }
 
     public virtual void Die()

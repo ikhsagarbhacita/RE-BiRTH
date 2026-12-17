@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class EnemyMidBoss : Enemy
@@ -191,7 +190,7 @@ public class EnemyMidBoss : Enemy
 
             playerHealth.TakeDamage(
                 attackDamage,
-                transform.position.x
+                transform.position.x, DamageCause
             );
 
             Debug.Log("MidBoss hit player!");

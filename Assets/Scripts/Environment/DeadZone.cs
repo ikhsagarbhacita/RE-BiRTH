@@ -10,7 +10,8 @@ public class DeadZone : MonoBehaviour
 
         if (player != null)
         {
-            player.Kill();
+            PlayerMovement movement = player.GetComponent<PlayerMovement>();
+            player.Kill(movement != null && !movement.isGround && movement.MaxFlyEnergy > 0f && movement.CurrentFlyEnergy <= 0f ? DeathCause.FlyEnergyDepleted : DeathCause.DeadZone);
         }
     }
 }

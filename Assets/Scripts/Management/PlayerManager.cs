@@ -10,11 +10,11 @@ public class PlayerManager : MonoBehaviour
 
     public static PlayerManager instance;
 
-    public enum DeathBehavior { RespawnAtCheckpoint, RestartLevel }
+    public enum DeathBehavior { RespawnAtCheckpoint, RestartLevel, GameOver }
 
     [Header("Player")]
     [SerializeField] private PlayerHealth player;
-    [SerializeField] private Transform respawnPoint; 
+    [SerializeField] private Transform respawnPoint;
 
     [Header("Death")]
     [SerializeField] private DeathBehavior onDeath = DeathBehavior.RespawnAtCheckpoint;
@@ -25,6 +25,7 @@ public class PlayerManager : MonoBehaviour
     public PlayerHealth Health => player;
     public Transform PlayerTransform => player != null ? player.transform : null;
     public bool IsPlayerAlive => player != null && !player.IsDead;
+    public bool UsesGameOver => onDeath == DeathBehavior.GameOver;
 
     private void Awake()
     {
@@ -33,10 +34,10 @@ public class PlayerManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
+
         instance = this;
 
-        if (player == null)
-            player = FindAnyObjectByType<PlayerHealth>();
+        if (player == null) player = FindAnyObjectByType<PlayerHealth>();
 
         if (player != null)
             respawnPosition = respawnPoint != null ? respawnPoint.position : player.transform.position;
@@ -57,12 +58,15 @@ public class PlayerManager : MonoBehaviour
         if (instance == this) instance = null;
     }
 
-    // Dipanggil Checkpoint
+    // Checkpoint
     public void UpdateRespawnPosition(Transform newRespawnPoint) => respawnPosition = newRespawnPoint.position;
 
     private void HandlePlayerDied()
     {
         OnPlayerDeath?.Invoke();
+
+        if (onDeath == DeathBehavior.GameOver) return;
+
         StartCoroutine(DeathRoutine());
     }
 
@@ -72,15 +76,20 @@ public class PlayerManager : MonoBehaviour
 
         if (onDeath == DeathBehavior.RestartLevel)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            RestartLevel();
             yield break;
         }
 
         player.Respawn(respawnPosition);
 
-        if (CameraMovement.instance != null)
-            CameraMovement.instance.Snap();
+        if (CameraMovement.instance != null) CameraMovement.instance.Snap();
 
         OnPlayerRespawn?.Invoke();
+    }
+
+    public void RestartLevel()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

@@ -24,6 +24,9 @@ public class PlayerMovement : MonoBehaviour
     public bool isMoving { get; private set; }
     public bool isFlying { get; private set; }
     public bool IsKnockedBack => knockbackTimer > 0f;
+    public float MaxFlyEnergy => flyDuration;
+    public float CurrentFlyEnergy => Mathf.Max(0f, flyDuration - flyTimer);
+    public float FlyEnergyNormalized => flyDuration > 0f ? Mathf.Clamp01(CurrentFlyEnergy / flyDuration) : 0f;
     private bool wasGround;
     private float coyoteTimeCounter;
     private InputSystem_Actions actions;
@@ -63,6 +66,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        if (Time.timeScale == 0f) return;
         MoveInput = actions.Player.Move.ReadValue<Vector2>().x;
         isMoving = MoveInput != 0;
 
@@ -81,6 +85,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Jumping(InputAction.CallbackContext ctx)
     {
+        if (Time.timeScale == 0f) return;
         jumpBufferCounter = jumpBufferTime;
         TryJump();
     }
@@ -154,6 +159,7 @@ public class PlayerMovement : MonoBehaviour
     #region Flying
     private void OnFlyPerformed(InputAction.CallbackContext ctx)
     {
+        if (Time.timeScale == 0f) return;
         StartFlying();
     }
 
